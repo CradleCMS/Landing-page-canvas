@@ -16,7 +16,7 @@
                 </g>
             </svg>
         </summary>
-        <ul class="{% if settings.navStyle == "header_mega" %}mega-menu{% endif %} {{ settings.headerBg | def:'bg-0' }}">
+        <ul class="{{ settings.headerBg | def:'bg-0' }}">
         {% for link in navigation[main-nav].links %}
             {% if link.type == 'navigation' %}
              <li>

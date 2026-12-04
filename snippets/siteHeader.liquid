@@ -1,14 +1,14 @@
-<header id="site-header" class="{{ settings.headerBg | def:'bg-0' }}">
+<header id="site-header">
     <a href='#main-content' class="skip-link">{{ 'Skip to content' | t:'default' }}</a>
     <div class="wrapper hamburger-menu">
-        {% if settings.headerUseLogo %}
-        <a id="title" href="/">
-            <img src="/logo.png" alt="{{ site.name }}" tabindex="0" class="logo">
-        </a>
-        {% else %}
-        <h1 id="title"><a href="/">{{ site.name }}</a></h1>
-        {% endif %}
-        <div class="nav-flexbox">
+        <div class="nav-left">
+            {% if settings.headerUseLogo %}
+            <a id="title" href="/">
+                <img src="/logo.png" alt="{{ site.name }}" tabindex="0" class="logo">
+            </a>
+            {% else %}
+            <h1 id="title"><a href="/">{{ site.name }}</a></h1>
+            {% endif %}            
             {% if settings.navStyle == "extendedNav" %}
             <ul class="extended-nav">
                 {% for link in navigation[settings.main_nav].links %}
@@ -18,9 +18,12 @@
                 {% endfor %}
             </ul>
             {% endif %}
+        </div>
+        <div class="nav-right">
+
             {% if settings.headerUseSearch %}
             <a-search include="articles" filter="title" lang="{{lang}}" class="header-searchbar-box">
-                <label class="flex">
+                <label>
                     <svg
                     xmlns="http://www.w3.org/2000/svg"
                     class="search-icon"
@@ -42,7 +45,7 @@
             <div id="language-menu-box">
                 {% if site.langs.size > 1 %}
                 <a-lang id="language-box">
-                    <select class="{{ settings.headerBg | def:'bg-0'}}" name="lang" value="{{lang}}">
+                    <select name="lang" value="{{lang}}">
                         {% for l in site.langs | keys | sort %}
                         <option value="{{ l }}" {% if l == lang %}selected{% endif %}>{{languages[l] | t:'default' }}</option>
                         {% endfor %}

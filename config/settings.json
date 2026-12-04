@@ -45,7 +45,6 @@
       "settings": [
         {
           "caption": "General colors",
-          "description": "The theme has built-in Light- and Dark-mode which is used dependent on the users browser settings.",
           "key": "general_colors",
           "type": "header"
         },
@@ -57,16 +56,10 @@
           "type": "color"
         },
         {
-          "caption": "Highlight text (--ok-t-hl)",
+          "caption": "Highlight text",
           "default": "#ffcf30",
           "key": "color-t-hl",
           "type": "color"
-        },
-        {
-          "caption": "Light mode",
-          "description": "Colors only for Light mode",
-          "key": "light_mode",
-          "type": "header"
         },
         {
           "caption": "Heading color",
@@ -80,13 +73,6 @@
           "default": "#000000",
           "description": "Used for most text",
           "key": "color-tc-0",
-          "type": "color"
-        },
-        {
-          "caption": "Less prominent text color",
-          "default": "#747474",
-          "description": "Used for figcaptions etc.",
-          "key": "color-tc-1",
           "type": "color"
         },
         {
@@ -126,72 +112,6 @@
           "default": "#cccccc",
           "key": "color-bg-2",
           "type": "color"
-        },
-        {
-          "caption": "Dark mode",
-          "key": "dark_mode",
-          "type": "header"
-        },
-        {
-          "caption": "Enable dark mode",
-          "description": "Colorscheme for users with their device on dark mode setting",
-          "key": "darkmodeEnabled",
-          "type": "checkbox"
-        },
-        {
-          "caption": "Heading color",
-          "default": "#ffffff",
-          "description": "Used for headings: h1, h2, h3 and h4",
-          "key": "color-d-hc-0",
-          "type": "color"
-        },
-        {
-          "caption": "Text color (main)",
-          "default": "#ffffff",
-          "key": "color-d-tc-0",
-          "type": "color"
-        },
-        {
-          "caption": "Text color (tc-1)",
-          "default": "#ababab",
-          "key": "color-d-tc-1",
-          "type": "color"
-        },
-        {
-          "caption": "Text color (tc-2)",
-          "default": "#929292",
-          "key": "color-d-tc-2",
-          "type": "color"
-        },
-        {
-          "caption": "Bg color (main)",
-          "default": "#000000",
-          "key": "color-d-bg-0",
-          "type": "color"
-        },
-        {
-          "caption": "Bg color (b-1)",
-          "default": "#212121",
-          "key": "color-d-bg-1",
-          "type": "color"
-        },
-        {
-          "caption": "Bg color (b-2)",
-          "default": "#3e3e3e",
-          "key": "color-d-bg-2",
-          "type": "color"
-        },
-        {
-          "caption": "Accent text color",
-          "default": "#5c9aff",
-          "key": "color-d-tc-accent",
-          "type": "color"
-        },
-        {
-          "caption": "Code color",
-          "default": "#ed5853",
-          "key": "color-d-tc-code",
-          "type": "color"
         }
       ],
       "default": null
@@ -202,23 +122,9 @@
       "caption": "Header",
       "settings": [
         {
-          "caption": "Background color",
-          "key": "headerBg",
-          "options": [
-            {
-              "caption": "Default",
-              "value": "bg-0"
-            },
-            {
-              "caption": "Darker",
-              "value": "bg-1"
-            },
-            {
-              "caption": "Darkest",
-              "value": "bg-2"
-            }
-          ],
-          "type": "select"
+          "caption": "Use Header",
+          "key": "headerEnable",
+          "type": "checkbox"
         },
         {
           "caption": "Main nav linklist",
@@ -233,10 +139,6 @@
             {
               "caption": "Default",
               "value": ""
-            },
-            {
-              "caption": "Mega menu",
-              "value": "header_mega"
             },
             {
               "caption": "Extended nav",

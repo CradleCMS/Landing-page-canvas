@@ -21,17 +21,13 @@
         {{ 'site.css' | stylesheet_tag }}
     </head>
     <body id="{{ meta.title | handle }}" class="template-{{ template | replace: '.', ' ' | split: ' ' | first | handle }}">
-        {% if template == 'index' %}
-            {{ contentForLayout }}
-        {% else %}
-        <div class="basic">
+        {% if settings.headerEnable %}
             {% include 'siteHeader' %}
-            <main id="main-content" tabindex="-1">
-                {{ contentForLayout }}
-            </main>
-            {% include 'siteFooter' %}
-        </div>
         {% endif %}
+        <main id="main-content" tabindex="-1">
+            {{ contentForLayout }}
+        </main>
+        {% include 'siteFooter' %}
     </body>
     {{ 'site.js' | script_tag }}
     {% component 'alang.liquid' %}
