@@ -21,16 +21,20 @@
               "value": "0"
             },
             {
-              "caption": "0.25 rem",
+              "caption": "Tiny",
               "value": "0.25rem"
             },
             {
-              "caption": "0.5 rem",
+              "caption": "Medium",
               "value": "0.5rem"
             },
             {
-              "caption": "1 rem",
+              "caption": "Large",
               "value": "1rem"
+            },
+            {
+              "caption": "XL",
+              "value": "2rem"
             }
           ],
           "type": "select"
@@ -49,16 +53,10 @@
           "type": "header"
         },
         {
-          "caption": "Buttons",
-          "default": "#3e67fa",
-          "description": "Accent color used mainly for buttons",
-          "key": "color-accent-0",
-          "type": "color"
-        },
-        {
-          "caption": "Highlight text",
-          "default": "#ffcf30",
-          "key": "color-t-hl",
+          "caption": "Bg color",
+          "default": "#ffffff",
+          "description": "Main bg color",
+          "key": "color-bg-0",
           "type": "color"
         },
         {
@@ -73,6 +71,19 @@
           "default": "#000000",
           "description": "Used for most text",
           "key": "color-tc-0",
+          "type": "color"
+        },
+        {
+          "caption": "Buttons",
+          "default": "#3e67fa",
+          "description": "Accent color used mainly for buttons",
+          "key": "color-accent-0",
+          "type": "color"
+        },
+        {
+          "caption": "Highlight text",
+          "default": "#ffcf30",
+          "key": "color-t-hl",
           "type": "color"
         },
         {
@@ -95,13 +106,6 @@
           "type": "color"
         },
         {
-          "caption": "Bg color (b-0)",
-          "default": "#ffffff",
-          "description": "Main bg color",
-          "key": "color-bg-0",
-          "type": "color"
-        },
-        {
           "caption": "Bg color (b-1)",
           "default": "#f0f0f0",
           "key": "color-bg-1",
@@ -112,6 +116,65 @@
           "default": "#cccccc",
           "key": "color-bg-2",
           "type": "color"
+        }
+      ],
+      "default": null
+    },
+    {
+      "key": "heroSection",
+      "type": "section",
+      "caption": "Hero section",
+      "settings": [
+        {
+          "caption": "Title",
+          "key": "heroTitle",
+          "type": "text"
+        },
+        {
+          "caption": "Image",
+          "description": "1200px x 500px",
+          "key": "heroImage",
+          "type": "image"
+        },
+        {
+          "caption": "Image alt text",
+          "key": "heroImgAlt",
+          "type": "text"
+        }
+      ],
+      "default": null
+    },
+    {
+      "key": "serviceSection",
+      "type": "section",
+      "caption": "Service section",
+      "settings": [
+        {
+          "caption": "Title",
+          "key": "serviceTitle",
+          "type": "text"
+        },
+        {
+          "caption": "Services",
+          "key": "serviceInfo",
+          "settings": [
+            {
+              "caption": "Title",
+              "key": "title",
+              "type": "text"
+            },
+            {
+              "caption": "Description",
+              "key": "desc",
+              "type": "text"
+            },
+            {
+              "caption": "Price",
+              "key": "price",
+              "type": "text"
+            }
+          ],
+          "type": "struct"
         }
       ],
       "default": null
@@ -187,6 +250,11 @@
       "type": "section",
       "caption": "Footer",
       "settings": [
+        {
+          "caption": "Use Footer",
+          "key": "footerEnable",
+          "type": "checkbox"
+        },
         {
           "caption": "About us text",
           "key": "footer_about_shop",

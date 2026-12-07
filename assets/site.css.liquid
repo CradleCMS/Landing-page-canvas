@@ -29,10 +29,6 @@ hr {
     height: 0;
     overflow: visible;
 }
-pre {
-    font-family: monospace, monospace;
-    font-size: 1em;
-}
 a {
     background-color: transparent;
 }
@@ -46,6 +42,7 @@ b,
 strong {
     font-weight: bolder;
 }
+pre,
 code,
 kbd,
 samp {
@@ -191,7 +188,7 @@ template {
     --lh-heading: 1.25;
     --t-hl:  {{ settings.color-t-hl | def:'#ffcf30' }};
     --accent-0: {{ settings.color-accent-0 | def:'#3e67fa' }};
-    --accent-1: color-mix(in oklab,var(--color-accent-0),var(--color-bg-0));
+    --accent-1: color-mix(in oklab,var(--accent-0),var(--bg-0));
     --tc-accent: {{ settings.color-tc-accent | def:'#3173de' }};
     --tc-code: {{ settings.color-tc-code | def:'#c23a30' }};
     --tc-0: {{ settings.color-tc-0 | def:'#000' }};
@@ -333,7 +330,6 @@ a {
     font-weight: var(--fw-1);
 }
 a,
-a:visited,
 a code,
 a mark,
 a samp {
@@ -349,7 +345,6 @@ canvas,
 dd,
 details,
 dialog,
-div,
 dl,
 embed,
 fieldset,
@@ -357,7 +352,6 @@ figcaption,
 figure,
 footer,
 form,
-header,
 hgroup,
 hr,
 iframe,
@@ -385,7 +379,6 @@ blockquote:last-child,
 dd:last-child,
 details:last-child,
 dialog:last-child,
-div:last-child,
 dl:last-child,
 dt:last-child,
 fieldset:last-child,
@@ -425,9 +418,9 @@ a.btn,
     border-radius: var(--br-box);
     color: #fff;
     font-weight: var(--fw-1);
-    height: 2.5rem;
+    font-size: var(--fs-sm);
     border: 2px solid var(--accent-0);
-    padding: var(--s-2) var(--s-3);
+    padding: 0.7rem 1.5rem;
     white-space: nowrap;
     min-width: auto;
 }
@@ -974,7 +967,7 @@ abbr {
     cursor: help;
 }
 @media (hover: hover) {
-    a:hover {
+    .body-text a:hover {
         text-decoration: underline;
     }
     input:hover:not(:disabled):not(:focus):not([type="submit"]):not([type="button"]):not([type="reset"]):not([type="range"]),
@@ -994,14 +987,15 @@ abbr {
     select:not([multiple]):not(:disabled):hover {
         cursor: pointer;
     }
-    button:hover:not(:disabled),
-    input[type="button"]:hover:not(:disabled),
-    input[type="reset"]:hover:not(:disabled),
-    input[type="submit"]:hover:not(:disabled),
-    a.btn:hover:not(:disabled),
-    .btn:hover:not(:disabled),
+    button:hover,
+    input[type="button"]:hover,
+    input[type="reset"]:hover,
+    input[type="submit"]:hover,
+    a.btn:hover,
+    .btn:hover
     {
         background-color: var(--accent-1);
+        border-color: var(--accent-1);
     }
     a.btn-outline:hover:not(:disabled),
     btn-outline:hover:not(:disabled) {
